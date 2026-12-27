@@ -14,6 +14,7 @@ import { CeertificationComponent } from './project_component/ceertification/ceer
 import { AwardComponent } from './project_component/award/award.component';
 import { TrainingComponent } from './project_component/training/training.component';
 import { EmailComponent } from './project_component/email/email.component';
+import { Email2Component } from './project_component/email2/email2.component';
 
 export const routes: Routes = [
   {
@@ -33,6 +34,7 @@ export const routes: Routes = [
       { path: 'contact', component: ContactComponent },
 
       { path: 'email', component: EmailComponent },
+      { path: 'email2', component: Email2Component },
 
       { path: '**', component: NotFoundComponent },
     ],
